@@ -9,8 +9,6 @@ We will need to:
 
 * Build a visual reward system
 
-* Incorporate google calendar API to allocate the best time for alerts
-
 * Store personalized data in a user profile
 
 * Build an appealing user interface for creating and managing goals
